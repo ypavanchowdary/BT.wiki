@@ -8,5 +8,7 @@
 
 **4. A Binary Tree with L leaves has at least   [Log2L] + 1   levels**
 
-**5. In a Binary tree, the number of leaf nodes is always one more than nodes with two children.**
+**5. In a Binary tree, the number of leaf nodes is always one more than nodes with two children.**![Image Not Found](https://github.com/ypavanchowdary/BT/blob/master/pics/Binary%20Tree.png)
+
+
     
